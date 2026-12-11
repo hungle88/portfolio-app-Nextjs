@@ -1,106 +1,42 @@
-# Portfolio App
+# Hung Le — Portfolio
 
-A modern, responsive portfolio application built with Next.js. 
-## Features
+A responsive portfolio highlighting frontend engineering experience, selected product work, and ways to get in touch.
 
-- 🎨 Modern and responsive design
-- ⚡ Built with Next.js for optimal performance
-- 📱 Mobile-friendly interface
-- 🎯 Project showcase section
-- 💼 Professional experience timeline
-- 🛠️ Skills and technologies display
-- 📧 Contact form integration
-- 🌙 Dark mode support (optional)
-- ♿ Accessibility-focused components
+## Built with
 
-## Tech Stack
+- Next.js 16 and React 19
+- TypeScript
+- Tailwind CSS 4
 
-- **Framework**: Next.js
-- **Styling**: CSS/Tailwind CSS
-- **Language**: JavaScript/TypeScript
-- **Deployment**: Vercel
+## Run locally
 
-## Getting Started
-
-### Prerequisites
-
-- Node.js 18+ or Bun
-- npm, yarn, pnpm, or bun package manager
-
-### Installation
-
-1. Clone the repository:
 ```bash
-git clone https://github.com/hungle88/porftolio-app.git
-cd porftolio-app
-```
-
-2. Install dependencies:
-```bash
-npm install
-# or
-yarn install
-# or
 pnpm install
-# or
-bun install
-```
-
-3. Run the development server:
-```bash
-npm run dev
-# or
-yarn dev
-# or
 pnpm dev
-# or
-bun dev
 ```
 
-4. Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) to view the site.
 
-## Usage
+## Contact form
 
-You can start editing the portfolio by modifying the files in the `app/` directory. The page will auto-update as you edit.
+The contact form uses Web3Forms. Copy the example environment file and add an access key from your Web3Forms account:
 
-### Key Directories
+```bash
+cp .env.example .env.local
+```
 
-- `/app` - Next.js application pages and layout
-- `/public` - Static assets (images, icons, etc.)
-- `/components` - Reusable React components
-- `/styles` - Global and component styles
+Set `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY` in `.env.local`, then restart the development server. Do not commit `.env.local`.
 
-## Customization
+## Personalize
 
-To make this portfolio your own:
+- Update the introduction, biography, and work history in `components/sections/`.
+- Edit project descriptions and technology tags in `components/sections/ProjectSection.tsx`.
+- Replace profile and project images in `public/images/`.
+- Update social links and contact details in the footer and contact section.
 
-1. Update your profile information in the header/hero section
-2. Add your projects in the projects showcase
-3. Update your skills and experience
-4. Configure your contact information
-5. Customize colors and styling to match your brand
+## Validate and build
 
-## Deployment
-
-The easiest way to deploy this portfolio is using the [Vercel Platform](https://vercel.com/new).
-
-### Deploy with Vercel
-
-1. Push your code to GitHub
-2. Visit [Vercel](https://vercel.com/new) and import your repository
-3. Vercel will automatically detect Next.js and configure the build settings
-4. Your portfolio will be live on a Vercel URL
-
-For more deployment options, check out the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying).
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial
-- [Vercel Documentation](https://vercel.com/docs) - deployment and hosting guides
-
----
-
-**Built with ❤️ using Next.js**
+```bash
+pnpm lint
+pnpm build
+```

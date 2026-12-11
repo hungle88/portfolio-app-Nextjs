@@ -9,7 +9,7 @@ import AnimationLayout from '@/components/layouts/AnimationLayout';
 
 export default function Home() {
   return (
-    <div>
+    <main>
       <AnimationLayout>
         <HeroSection />
         <AboutSection />
@@ -19,6 +19,6 @@ export default function Home() {
         <Footer />
         <Toaster />
       </AnimationLayout>
-    </div>
+    </main>
   );
 }

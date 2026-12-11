@@ -32,9 +32,9 @@ function LinkButton({
     `;
 
   const variants = {
-    primary: `bg-primary text-background border-border`,
-    outline: `bg-transparent text-test border-border hover:text-primary
-        hover: border-primary hover:bg-primary/10`,
+    primary: 'bg-primary text-background border-primary',
+    outline:
+      'bg-transparent text-text border-border hover:text-primary hover:border-primary hover:bg-primary/10',
   };
   return (
     <Link download={download} className={`${baseStyles} ${variants[variant]}`} href={href}>

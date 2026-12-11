@@ -1,30 +1,32 @@
 import ProjectCard from '../project/ProjectCard';
 import SectionHeader from '../ui/SectionHeader';
 
-//need screenshots from cigna, evernorth and expresscripts
 const projects = [
   {
-    title: 'Cigna app',
-    description: 'description 1 description 1 description 1 description 1',
+    title: 'Cigna web experience',
+    description:
+      'Selected healthcare product work focused on clear, accessible member experiences and dependable account workflows.',
     image: '/images/cigna.png',
-    tags: ['React', 'Nx Monorepo'],
-    liveUrl: '',
+    tags: ['React', 'TypeScript', 'Nx'],
   },
   {
-    title: 'Evernorth app',
-    description: 'description 2 description 2 description 2 description 2',
+    title: 'Evernorth platform',
+    description:
+      'Responsive digital experiences that help members navigate healthcare services and account tasks.',
     image: '/images/evernorth.png',
-    tags: ['React'],
+    tags: ['React', 'TypeScript', 'Accessibility'],
   },
   {
-    title: 'express-script app',
-    description: 'description 3 description 3 description 3 description 3',
+    title: 'Express Scripts experience',
+    description:
+      'Healthcare commerce experiences spanning checkout, payments, and prescription order management.',
     image: '/images/express-script.webp',
-    tags: ['React'],
+    tags: ['React', 'JavaScript', 'Responsive UI'],
   },
   {
-    title: 'evernorth mobile app',
-    description: 'description 4 description 4 description 4 description 4',
+    title: 'Evernorth mobile',
+    description:
+      'Mobile product work bringing essential healthcare account and service workflows to iOS and Android.',
     image: '/images/evernorth-mobile.png',
     tags: ['React Native'],
   },
@@ -38,15 +40,15 @@ rounded-full blur-3xl bg-primary/10'
       />
       <div className='w-[90%] max-w-6xl mx-auto space-y-12'>
         <SectionHeader
-          title='Some of my latest'
-          highlight='works'
+          title='Selected product'
+          highlight='experiences'
           badge='Projects'
-          description='A selection of projects I built and delivered.'
+          description='A few examples of the customer-facing healthcare and commerce products I’ve helped build. These enterprise projects are presented as high-level work samples.'
         />
 
         <div className='grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10'>
-          {projects.map((project, index) => (
-            <ProjectCard {...project} key={index} />
+          {projects.map((project) => (
+            <ProjectCard {...project} key={project.title} />
           ))}
         </div>
       </div>

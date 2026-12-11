@@ -30,29 +30,33 @@ md:flex-row md:items-start md:justify-between md:text-left'
             <Link
               href='https://github.com/hungle88/'
               target='_blank'
+              rel='noreferrer'
+              aria-label='GitHub profile'
               className='w-10 h-10 rounded-full
                 flex items-center justify-center
                 border border-border
-                text-gray-300hover:text-primary hover:border-primary
-                hover:shadow-[0_0_20px_rgba(32,178,166,9.2)]'
+                text-gray-300 hover:text-primary hover:border-primary
+                hover:shadow-[0_0_20px_rgba(32,178,166,0.2)]'
             >
               <LuGithub className='w-5 h-5' />
             </Link>
             <Link
               href='https://www.linkedin.com/in/hungle88/'
               target='_blank'
+              rel='noreferrer'
+              aria-label='LinkedIn profile'
               className='w-10 h-10 rounded-full
                 flex items-center justify-center
                 border border-border
-                text-gray-300hover:text-primary hover:border-primary
-                hover:shadow-[0_0_20px_rgba(32,178,166,9.2)]'
+                text-gray-300 hover:text-primary hover:border-primary
+                hover:shadow-[0_0_20px_rgba(32,178,166,0.2)]'
             >
               <LuLinkedin className='w-5 h-5' />
             </Link>
           </div>
         </div>
         <div className='h-px bg-border' />
-        <p className='text-center text-gray-40 text-sm'>
+        <p className='text-center text-gray-400 text-sm'>
           &copy; {new Date().getFullYear()} Hung Le. All rights reserved.
         </p>
       </div>

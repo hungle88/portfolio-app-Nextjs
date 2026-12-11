@@ -15,12 +15,12 @@ function SectionHeader({
       {badge && (
         <span
           className='inline-block text-sm text-primary
-                bg-primary/10 px-4 py-1.5rounded-full border border-border'
+                bg-primary/10 px-4 py-1.5 rounded-full border border-border'
         >
           {badge}
         </span>
       )}
-      <h2 className='text-3xl md:text-4xl font-boldtext-text leading-tight'>
+      <h2 className='text-3xl md:text-4xl font-bold text-text leading-tight'>
         {title} {highlight && <span className='text-primary'>{highlight}</span>}
       </h2>
       {description && (

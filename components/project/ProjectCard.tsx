@@ -17,7 +17,7 @@ function ProjectCard({
   tags,
 }: ProjectCardProps) {
   return (
-    <div
+    <article
       className='group relative overflow-hidden
   rounded-2xl
   bg-surface border border-border
@@ -27,7 +27,8 @@ function ProjectCard({
       <div className='relative h-60 md:h-64 overflow-hidden'>
         <Image
           src={image}
-          alt={title}
+          alt={`${title} project preview`}
+          sizes='(max-width: 768px) 90vw, 45vw'
           fill
           className='w-full h-full object-cover transition duration-500 group-hover:scale-105'
         />
@@ -43,7 +44,7 @@ function ProjectCard({
         >
           {title}
         </h3>
-        <p className='text-gray-400 text0sm leading-relaxed'>{description}</p>
+        <p className='text-gray-400 text-sm leading-relaxed'>{description}</p>
         <div className='flex flex-wrap gap-2'>
           {tags.map((tag) => (
             <span
@@ -62,8 +63,9 @@ function ProjectCard({
             <Link
               href={liveUrl}
               target='_blank'
+              rel='noreferrer'
               className='flex items-center gap-1
-                text-sm text-text-muted
+                text-sm text-gray-300
                 hover:text-primary transition'
             >
               <LuExternalLink className='w-4 h-4' />
@@ -72,7 +74,7 @@ function ProjectCard({
           )}
         </div>
       </div>
-    </div>
+    </article>
   );
 }
 

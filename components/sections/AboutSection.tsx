@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { LuCode, LuDatabase, LuRocket } from 'react-icons/lu';
+import { LuAccessibility, LuCode, LuGauge } from 'react-icons/lu';
 
 function AboutSection() {
   return (
@@ -12,7 +12,12 @@ function AboutSection() {
         className='w-[90%] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16
     items-center'
       >
-        <div data-aos="fade-right" data-aos-delay="100" data-aos-anchor-placement="top-center" className='flex justify-center lg:justify-start'>
+        <div
+          data-aos='fade-right'
+          data-aos-delay='100'
+          data-aos-anchor-placement='top-center'
+          className='flex justify-center lg:justify-start'
+        >
           <div
             className='relative w-85 h-85 md:w-120 md:h-120 
             rounded-2xl
@@ -28,14 +33,20 @@ blur-2xl'
               <Image
                 fill
                 src='/images/photo-crossed-arms.png'
-                alt='About me'
+                alt='Hung Le'
+                sizes='(max-width: 1024px) 85vw, 40vw'
                 className='z-10 object-cover rounded-xl'
               />
             </div>
           </div>
         </div>
 
-        <div className='space-y-6' data-aos="fade-left" data-aos-delay="100" data-aos-anchor-placement="top-center">
+        <div
+          className='space-y-6'
+          data-aos='fade-left'
+          data-aos-delay='100'
+          data-aos-anchor-placement='top-center'
+        >
           <span
             className='text-sm text-primary bg-primary/10 px-4 py-1.5
             rounded-full border border-border inline-block'
@@ -46,21 +57,21 @@ blur-2xl'
             className='text-3xl md:text-4xl font-bold text-text 
           leading-tight'
           >
-            I build scalable and user-focues web applications
+            Engineering that puts people first
           </h2>
           <p className='text-gray-300 max-w-xl'>
-            I’m a Frontend Engineer with 5+ years of experience building
-            responsive, accessible, and scalable web applications.
+            I’m a frontend engineer with 5+ years of experience building
+            responsive web and mobile applications for enterprise products.
           </p>
           <p className='text-gray-300 max-w-xl'>
-            I specialize in React, TypeScript, and JavaScript, with experience
-            delivering enterprise features across healthcare, checkout,
-            payments, and customer-facing applications.
+            My work spans healthcare and commerce, including checkout,
+            payments, account management, and mobile experiences. I work
+            primarily with React, TypeScript, and React Native.
           </p>
           <p className='text-gray-300 max-w-xl'>
-            I enjoy turning complex requirements into clean, intuitive user
-            experiences with a strong focus on performance, accessibility, and
-            maintainable code.
+            I partner with product, design, QA, and engineering to make
+            complex workflows feel simple—with accessibility, performance,
+            and maintainability built in.
           </p>
           <div className='grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4'>
             <div
@@ -74,7 +85,7 @@ blur-2xl'
               className='p-4 rounded-xl bg-surface border border-border
              text-center'
             >
-              <LuDatabase className='mx-auto mb-2 text-primary w-6 h-6' />
+              <LuAccessibility className='mx-auto mb-2 text-primary w-6 h-6' />
               <p className='text-text text-sm'>Accessibility</p>
             </div>
 
@@ -82,7 +93,7 @@ blur-2xl'
               className='p-4 rounded-xl bg-surface border border-border
              text-center'
             >
-              <LuRocket className='mx-auto mb-2 text-primary w-6 h-6' />
+              <LuGauge className='mx-auto mb-2 text-primary w-6 h-6' />
               <p className='text-text text-sm'>Performance</p>
             </div>
           </div>

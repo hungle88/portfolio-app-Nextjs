@@ -4,9 +4,9 @@ const experiences = [
   {
     role: 'Frontend Engineer',
     company: 'Evernorth (Cigna)',
-    period: '5/2022 - 4/2026',
+    period: 'May 2022 – April 2026',
     description:
-      'Building and maintaining enterprise web and mobile applications. Delivered user-facing features across healthcare, checkout, payments, order management, and other complex workflows. I focus on creating accessible, high-performing, and maintainable applications while collaborating closely with product, UX, QA, and engineering teams.',
+      'Built and maintained enterprise web and mobile experiences across healthcare, checkout, payments, and order management. Partnered with product, design, QA, and engineering to ship accessible, reliable features for complex customer workflows.',
     technologies: [
       'HTML',
       'CSS',
@@ -27,20 +27,23 @@ function ExperienceSection() {
       />
       <div className='container mx-auto px-6 relative z-10'>
         <SectionHeader
-          title='Experience that'
-          highlight='speaks volume'
+          title='Professional'
+          highlight='experience'
           badge='Experience'
-          description='A timeline of my growth as a developer.'
+          description='Building customer-facing web and mobile products in enterprise environments.'
         />
         <div className='relative mt-14'>
           <div
             className='absolute left-0 md:left-1/2 top-0 bottom-0 w-0.5
             bg-linear-to-b from-primary/70 via-primary/30 to-transparent
-            md: -translate-x-1/2 shadow-[0)0_25px_rgba(32,178,166, 0.8)]'
+            md:-translate-x-1/2 shadow-[0_0_25px_rgba(32,178,166,0.8)]'
           />
           <div className='space-y-12'>
             {experiences.map((exp, index) => (
-              <div key={index} className='relative grid md:grid-cols-2 gap-8'>
+              <article
+                key={`${exp.company}-${exp.role}`}
+                className='relative grid md:grid-cols-2 gap-8'
+              >
                 <div
                   className='absolute left-0 md:left-1/2 top-0 w-3
 h-3 bg-primary rounded-full -translate-x-1/2 ring-4
@@ -68,14 +71,18 @@ ring-background z-10'
                     <div
                       className={`flex flex-wrap gap-2 mt-4 ${index % 2 === 0 ? 'md:justify-end' : ''}`}
                     >
-                      {exp.technologies.map((tech, techIndex) => (
-                        <span key={techIndex} className='px-3 py-1 bg-surface text-xs 
-                        rounded-full text-gray-300'>{tech}</span>
+                      {exp.technologies.map((tech) => (
+                        <span
+                          key={tech}
+                          className='px-3 py-1 bg-surface text-xs rounded-full text-gray-300'
+                        >
+                          {tech}
+                        </span>
                       ))}
                     </div>
                   </div>
                 </div>
-              </div>
+              </article>
             ))}
           </div>
         </div>

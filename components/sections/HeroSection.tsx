@@ -1,4 +1,3 @@
-import React from 'react';
 import DotGrid from '../hero/background';
 import LinkButton from '../ui/LinkButton';
 import { LuArrowRight } from 'react-icons/lu';
@@ -28,31 +27,29 @@ function HeroSection() {
         />
       </div>
       <div
-        className='relateive z-10 w-[90%] mx-auto grid grid-cols-1
+        className='relative z-10 w-[90%] mx-auto grid grid-cols-1
         lg:grid-cols-2 gap-6 items-center'
       >
         <div className='space-y-6'>
-          <span
-          data-aos="fade-up"
+          <p
+            data-aos='fade-up'
             className='inline-block px-4 py-1.5 rounded-full bg-primary/10
              text-primary text-sm border border-border'
           >
-            Frontend Engineer | React • TypeScript • JavaScript • React Native •
-            Next.js
-          </span>
+            Frontend engineer · React · TypeScript · React Native
+          </p>
           <h1
             className='text-4xl md:text-5xl lg:text-6xl font-bold 
           leading-tight text-text/90'
           >
-            Building modern web experiences with 
-            <span className='text-primary/70'> clean code</span>
+            Thoughtful digital experiences,
+            <span className='text-primary/70'> built to scale.</span>
           </h1>
           <p className='text-gray-400 max-w-lg tracking-wide'>
-            Frontend Engineer with 5+ years of experience building React, React
-            Native, TypeScript, and JavaScript applications, including
-            enterprise product environments. Delivered user-facing workflows
-            across checkout, payments, invoices, dashboards, account flows,
-            order management, and mobile experiences.{' '}
+            I’m a frontend engineer with 5+ years of experience building web
+            and mobile products. I turn complex requirements into clear,
+            accessible experiences across healthcare, commerce, and account
+            management.
           </p>
           <div className='flex items-center gap-4 pt-2'>
             <LinkButton
@@ -78,7 +75,14 @@ function HeroSection() {
               flex items-center justify-center'
           >
             <div className='absolute inset-0 rounded-full bg-primary/40 blur-3xl'/>
-            <Image fill src="/images/photo-edit.png" alt="profile"  className='z-10 object-cover rounded-full'/>
+            <Image
+              fill
+              src='/images/photo-edit.png'
+              alt='Hung Le, frontend engineer'
+              sizes='(max-width: 1024px) 85vw, 40vw'
+              priority
+              className='z-10 object-cover rounded-full'
+            />
           </div>
         </div>
       </div>

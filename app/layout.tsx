@@ -10,8 +10,34 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Hung Le's Portfolio",
-  description: "Hung LE's Portfolio",
+  title: {
+    default: 'Hung Le | Frontend Engineer',
+    template: '%s | Hung Le',
+  },
+  description:
+    'Frontend Engineer specializing in React, React Native, TypeScript, and accessible, high-performance web experiences.',
+  keywords: [
+    'Hung Le',
+    'Frontend Engineer',
+    'React',
+    'React Native',
+    'Next.js',
+    'TypeScript',
+  ],
+  authors: [{ name: 'Hung Le' }],
+  creator: 'Hung Le',
+  openGraph: {
+    title: 'Hung Le | Frontend Engineer',
+    description:
+      'Building accessible, scalable web and mobile experiences with React and TypeScript.',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary',
+    title: 'Hung Le | Frontend Engineer',
+    description:
+      'Building accessible, scalable web and mobile experiences with React and TypeScript.',
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<'/'>) {

@@ -22,23 +22,38 @@ function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 40);
     };
+    handleScroll();
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
-  });
+  }, []);
+
+  useEffect(() => {
+    if (!navOpen) return;
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setNavOpen(false);
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [navOpen]);
+
   return (
     <>
-    <div>
       <nav
+        aria-label='Main navigation'
         className={`fixed top-0 left-0 w-full z-60 transition-all duration-300 ${scrolled ? 'backdrop-blur-2xl' : 'bg-transparent'}`}
       >
-        <div className='w-[95%] lag:w-[90%] mx-auto h-16 flex items-center justify-between'>
+        <div className='w-[95%] lg:w-[90%] mx-auto h-16 flex items-center justify-between'>
           <Logo />
           <ul
             className='hidden lg:flex items-center gap-1 py-2.5 px-1 rounded-full bg-surface/60
             backdrop-blur-xl border border-border'
           >
-            {navLinks.map((link, index) => (
-              <li key={index}>
+            {navLinks.map((link) => (
+              <li key={link.href}>
                 <Link
                   href={link.href}
                   className='px-4 py-2 rounded-full text-sm font-medium text-gray-300 transition-all duration-300
@@ -53,14 +68,18 @@ function Navbar() {
             <LinkButton
               iconPosition='left'
               icon={LuDownload}
-              text='download resume'
+              text='Download résumé'
               href='/documents/Hung_Le_Resume_Front_End_Engineer.pdf'
               rounded
               download
             />
           </div>
           <button
-          onClick={() => setNavOpen(!navOpen)}
+            onClick={() => setNavOpen((isOpen) => !isOpen)}
+            type='button'
+            aria-label={navOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            aria-controls='mobile-navigation'
+            aria-expanded={navOpen}
             className='z-50
           lg:hidden 
           w-10 h-10 rounded-lg
@@ -68,15 +87,18 @@ function Navbar() {
           border border-border
           bg-surface/60
           text-text
-          hover: border-primary hover:text-primary
+          hover:border-primary hover:text-primary
           transition'
           >
             {navOpen ? <LuX size={22} /> : <LuMenu size={22} />}
           </button>
         </div>
       </nav>
-    </div>
-    <MobileNav navOpen={navOpen}/>
+      <MobileNav
+        navOpen={navOpen}
+        onClose={() => setNavOpen(false)}
+        links={navLinks}
+      />
     </>
   );
 }
